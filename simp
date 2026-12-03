@@ -1,0 +1,4 @@
+def min_max (num):
+    return min(num),max(num)
+low, High = min_max([445,58,96,100,])
+print(f"the mininum is {low} and maximum is {High}.")
