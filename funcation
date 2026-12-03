@@ -1,0 +1,4 @@
+def summarize(*score,**meta):
+    avg = sum(score)/len(score)
+    return{"average":avg,"detales":meta}
+print(summarize(45,2,56,subject="meta", term=1))
