@@ -1,0 +1,4 @@
+x=int(input("enter a frist num:"))
+y=int(input("enter a second num:"))
+result=x+y
+print("the sum of", x, "and", y , "is:",result)
